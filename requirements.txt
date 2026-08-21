@@ -1,0 +1,10 @@
+# Core dependencies for MyTT indicator library
+numpy
+pandas
+
+# Used by hb_hq_api.py for fetching crypto market data
+requests
+urllib3
+
+# Optional: used for the plotting demos in README.md
+matplotlib
